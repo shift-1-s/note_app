@@ -6,11 +6,11 @@
 
 <div id="notes">
   <% @notes.each do |note| %>
-    <%= render 'note' %>
+    <%= render note %>
     <p>
-      <%= link_to "Show this note", note_path %>
+      <%= link_to "Show this note", note_path(note) %>
     </p>
   <% end %>
 </div>
 
-<%= link_to "New note", newnote_path %>
+<%= link_to "New note", new_note_path %>
